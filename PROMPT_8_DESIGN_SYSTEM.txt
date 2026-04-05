@@ -1,0 +1,316 @@
+Buatkan dokumentasi Design System & UI Guidelines untuk project React "Daerah Indonesia".
+
+Project: Daerah Indonesia - Platform penjelajahan wilayah Indonesia
+Tech Stack: React 18 + Tailwind CSS
+Design Tool: Tailwind CSS
+
+Buatkan dokumentasi dengan struktur:
+
+**Design Philosophy**
+
+🎨 **Design Principles**
+- Simplicity
+- Accessibility
+- Responsiveness
+- Performance
+- User-centric design
+
+**Color System**
+
+🎨 **Color Palette**
+- Primary Colors
+  - Blue
+  - Indigo
+  - Color codes (HEX, RGB)
+  - Usage guidelines
+
+- Secondary Colors
+  - Supporting colors
+  - Accent colors
+  - Background colors
+
+- Neutral Colors
+  - Grays
+  - Black
+  - White
+  - Usage for backgrounds, borders, text
+
+- Semantic Colors
+  - Success (green)
+  - Warning (yellow)
+  - Error (red)
+  - Info (blue)
+
+📊 **Color Usage**
+- Brand colors usage
+- Call-to-action colors
+- Status indicator colors
+- Light mode colors
+- Dark mode colors
+
+**Typography**
+
+🔤 **Font Stack**
+- Primary font
+- Fallback fonts
+- Font loading strategy
+- Font weights used
+
+📏 **Font Sizes**
+- Scale/ratio
+- Heading sizes (H1-H6)
+- Body text size
+- Small text
+- Large text
+- Tailwind size mapping
+
+🪜 **Line Height**
+- Line height scale
+- Body line height
+- Heading line height
+- Compact vs spacious
+
+**Spacing System**
+
+📐 **Spacing Scale**
+- Base unit (e.g., 4px, 8px)
+- Spacing increments
+- Tailwind spacing map
+- Usage guidelines
+
+📍 **Padding & Margin**
+- Component padding standards
+- Page margin/padding
+- Vertical spacing rules
+- Horizontal spacing rules
+
+**Components Library**
+
+🧩 **UI Components**
+
+Button Component
+- Styles: Primary, secondary, outlined, ghost
+- Sizes: Small, medium, large
+- States: Default, hover, active, disabled
+- Icons: With/without icons
+- Usage examples
+- Code examples
+
+Card Component
+- Layouts
+- Shadow styles
+- Padding standards
+- Responsive behavior
+
+Input Fields
+- Text input
+- Textarea
+- Select dropdown
+- Checkbox
+- Radio button
+- Styling
+- States (focus, error, disabled)
+
+Navigation
+- Navbar styling
+- Menu items
+- Active states
+- Responsive menu
+- Mobile menu
+
+Lists
+- Ordered lists
+- Unordered lists
+- Definition lists
+- List styling
+
+Badges & Tags
+- Colors
+- Sizes
+- Removable tags
+
+Alerts & Messages
+- Alert styles
+- Notification styles
+- Toast styles
+- Icons & colors
+- Close actions
+
+Modals & Dialogs
+- Modal structure
+- Overlay
+- Close button
+- Actions
+
+Forms
+- Form layout
+- Label placement
+- Error messages
+- Help text
+- Required field indicators
+
+**Layout Patterns**
+
+📐 **Grid System**
+- Container widths
+- Responsive columns
+- Gap between columns
+- Breakpoint behavior
+
+🔲 **Responsive Breakpoints**
+- Mobile (320px+)
+- Tablet (768px+)
+- Desktop (1024px+)
+- Wide screen (1280px+)
+- UltraWide (1536px+)
+
+**Responsive Design**
+
+📱 **Mobile First Approach**
+- Base styles untuk mobile
+- Progressive enhancement
+- Touch-friendly sizes
+- Mobile navigation
+
+💻 **Desktop Optimization**
+- Larger interactions
+- Hover states
+- Advanced layouts
+- Multi-column designs
+
+**Icons & Images**
+
+🖼️ **Icon System**
+- Emoji icons used
+- SVG icons (jika ada)
+- Icon sizes
+- Icon colors
+- Accessibility for icons
+
+📸 **Image Guidelines**
+- Image formats (PNG, JPG, WebP)
+- Image optimization
+- Responsive images
+- Image sizing
+- Alt text requirements
+
+**Animation & Motion**
+
+✨ **Animations**
+- Transition timing
+- Duration standards
+- Easing functions
+- Animation types
+- Performance considerations
+
+🎬 **Interactions**
+- Hover states
+- Click feedback
+- Loading animations
+- Scroll animations
+
+**Accessibility**
+
+♿ **WCAG Compliance**
+- Level A compliance
+- Color contrast ratios
+- Text readability
+- Screen reader support
+
+🔊 **Semantic HTML**
+- Proper heading hierarchy
+- Semantic elements usage
+- ARIA labels
+- Role definitions
+
+⌨️ **Keyboard Navigation**
+- Tab order
+- Focus indicators
+- Keyboard shortcuts
+- Accessible focus states
+
+**Dark Mode** (jika applicable)
+
+🌙 **Dark Theme**
+- Background colors
+- Text colors
+- Component adaptations
+- Transition effects
+- Dark mode toggle
+
+**States & Interactions**
+
+🎯 **Component States**
+- Default state
+- Hover state
+- Active/pressed state
+- Focus state
+- Disabled state
+- Loading state
+- Error state
+- Success state
+
+**Brand Elements**
+
+🏢 **Logo & Branding**
+- Logo usage
+- Logo sizes
+- Clear space
+- Color variations
+- Logo don'ts
+
+📝 **Typography for Branding**
+- Brand font
+- Brand color usage
+- Tone of voice
+- Messaging guidelines
+
+**Design Tokens**
+
+🎫 **Token System** (in Tailwind)
+- Color tokens
+- Spacing tokens
+- Typography tokens
+- Border radius tokens
+- Shadow tokens
+- Duration tokens
+
+**Code Standards for Styling**
+
+💻 **Tailwind CSS Usage**
+- Utility-first approach
+- Class naming conventions
+- When to use custom CSS
+- Custom colors/spacing extension
+- Plugin usage
+
+🎨 **CSS Architecture**
+- BEM methodology (optional)
+- CSS organization
+- Custom CSS file location
+- Variable naming
+
+**Design QA Checklist**
+
+✅ **Design Review Checklist**
+- [ ] Colors match brand
+- [ ] Typography hierarchy clear
+- [ ] Spacing consistent
+- [ ] Components aligned
+- [ ] Responsive on all breakpoints
+- [ ] Accessibility standards met
+- [ ] Dark mode tested
+- [ ] Interactive states clear
+- [ ] Performance optimized
+- [ ] Consistent with design system
+
+**Resources**
+
+📚 **Design Resources**
+- Tailwind CSS documentation
+- Color palette files
+- Font files
+- Icon libraries
+- Design inspiration
+
+Format: Comprehensive design system documentation dengan visual descriptions dan code examples.
